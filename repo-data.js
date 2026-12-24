@@ -1,0 +1,330 @@
+window.PORTFOLIO_DATA = {
+  "refreshedAt": "2026-12-24T17:56:19.845100+00:00",
+  "profile": {
+    "login": "gugakatsi",
+    "name": "Guga Katsiashvili",
+    "bio": "Product-oriented software engineer interested in software internals, computer science, and building things from first principles.",
+    "url": "https://github.com/gugakatsi"
+  },
+  "repos": [
+    {
+      "name": "pipeline-ts",
+      "url": "https://github.com/gugakatsi/pipeline-ts",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-24T16:04:29Z",
+      "pushed": "2026-12-24T15:57:45Z"
+    },
+    {
+      "name": "orchestrator-go",
+      "url": "https://github.com/gugakatsi/orchestrator-go",
+      "description": null,
+      "language": "Go",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-23T12:16:13Z",
+      "pushed": "2026-12-23T12:14:39Z"
+    },
+    {
+      "name": "hefe",
+      "url": "https://github.com/gugakatsi/hefe",
+      "description": "Framework-independent headless file explorer engine with command-driven state management and extensible event handling.",
+      "language": "JavaScript",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-22T16:51:58Z",
+      "pushed": "2026-12-22T14:12:01Z"
+    },
+    {
+      "name": "mini-git-ruby",
+      "url": "https://github.com/gugakatsi/mini-git-ruby",
+      "description": "A minimal Git implementation in Ruby exploring content-addressable storage, object serialization, hashing, compression, and version control internals.",
+      "language": "Ruby",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-22T16:47:10Z",
+      "pushed": "2026-12-22T16:46:50Z"
+    },
+    {
+      "name": "lox-vm-c",
+      "url": "https://github.com/gugakatsi/lox-vm-c",
+      "description": "Bytecode virtual machine for the Lox programming language, implemented in C.",
+      "language": "C",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-22T16:43:46Z",
+      "pushed": "2025-05-02T11:43:27Z"
+    },
+    {
+      "name": "mini-docker-c",
+      "url": "https://github.com/gugakatsi/mini-docker-c",
+      "description": "Minimal container runtime exploring Linux namespaces, filesystem isolation and Docker registries in C.",
+      "language": "C",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-22T16:43:26Z",
+      "pushed": "2026-12-22T16:48:09Z"
+    },
+    {
+      "name": "jack-VM",
+      "url": "https://github.com/gugakatsi/jack-VM",
+      "description": "jack lang vm translator",
+      "language": "JavaScript",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-22T16:13:02Z",
+      "pushed": "2026-12-19T14:44:15Z"
+    },
+    {
+      "name": "finite-automata",
+      "url": "https://github.com/gugakatsi/finite-automata",
+      "description": "Experiments with nondeterministic and deterministic finite automata.",
+      "language": "JavaScript",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-22T15:38:23Z",
+      "pushed": "2026-12-19T14:51:40Z"
+    },
+    {
+      "name": "uniguide-web-react",
+      "url": "https://github.com/gugakatsi/uniguide-web-react",
+      "description": null,
+      "language": "JavaScript",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-22T15:35:00Z",
+      "pushed": "2026-12-19T14:17:11Z"
+    },
+    {
+      "name": "uniguide-android",
+      "url": "https://github.com/gugakatsi/uniguide-android",
+      "description": "[Historical] education platform, helping Georgian students choosing university/faculty",
+      "language": "Kotlin",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-22T15:32:12Z",
+      "pushed": "2026-12-19T14:18:50Z"
+    },
+    {
+      "name": "zig-lunar-lander",
+      "url": "https://github.com/gugakatsi/zig-lunar-lander",
+      "description": "Arcade Lunar Lander game in zig",
+      "language": "C",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-22T15:31:54Z",
+      "pushed": "2026-12-19T14:26:41Z"
+    },
+    {
+      "name": "jack-compiler",
+      "url": "https://github.com/gugakatsi/jack-compiler",
+      "description": "Jack lang compiler",
+      "language": "JavaScript",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-22T15:31:39Z",
+      "pushed": "2026-12-19T14:42:46Z"
+    },
+    {
+      "name": "jack-tetris",
+      "url": "https://github.com/gugakatsi/jack-tetris",
+      "description": "Tetris written in Jack language (nand2tetris)",
+      "language": "HTML",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-22T15:31:24Z",
+      "pushed": "2026-12-19T14:37:41Z"
+    },
+    {
+      "name": "dns-server-python",
+      "url": "https://github.com/gugakatsi/dns-server-python",
+      "description": null,
+      "language": "Python",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-22T15:30:35Z",
+      "pushed": "2026-12-22T16:49:49Z"
+    },
+    {
+      "name": "http-server-java",
+      "url": "https://github.com/gugakatsi/http-server-java",
+      "description": null,
+      "language": "Java",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-22T15:30:16Z",
+      "pushed": "2026-12-22T16:50:45Z"
+    },
+    {
+      "name": "brackeys21.1",
+      "url": "https://github.com/gugakatsi/brackeys21.1",
+      "description": null,
+      "language": "Lua",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-19T14:03:28Z",
+      "pushed": "2026-12-19T15:43:33Z"
+    },
+    {
+      "name": "1st-neural-network",
+      "url": "https://github.com/gugakatsi/1st-neural-network",
+      "description": null,
+      "language": "Python",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-19T14:03:05Z",
+      "pushed": "2026-10-06T16:29:17Z"
+    },
+    {
+      "name": "Crafting-Interpreters-LOX",
+      "url": "https://github.com/gugakatsi/Crafting-Interpreters-LOX",
+      "description": null,
+      "language": "Java",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-19T14:00:59Z",
+      "pushed": "2025-04-28T12:07:35Z"
+    },
+    {
+      "name": "gnu-explore",
+      "url": "https://github.com/gugakatsi/gnu-explore",
+      "description": null,
+      "language": "C",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-19T14:00:37Z",
+      "pushed": "2024-07-21T01:17:28Z"
+    },
+    {
+      "name": "Hacksambler",
+      "url": "https://github.com/gugakatsi/Hacksambler",
+      "description": ".hack assembler ",
+      "language": "Assembly",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "updated": "2026-12-19T13:56:02Z",
+      "pushed": "2026-12-19T14:31:19Z"
+    },
+    {
+      "name": "react",
+      "url": "https://github.com/gugakatsi/react",
+      "description": "The library for web and native user interfaces.",
+      "language": "JavaScript",
+      "stars": 0,
+      "fork": true,
+      "archived": false,
+      "updated": "2026-06-09T20:29:01Z",
+      "pushed": "2024-03-01T17:33:22Z"
+    },
+    {
+      "name": "redux",
+      "url": "https://github.com/gugakatsi/redux",
+      "description": "Predictable state container for JavaScript apps",
+      "language": null,
+      "stars": 0,
+      "fork": true,
+      "archived": false,
+      "updated": "2023-08-15T15:58:37Z",
+      "pushed": "2023-08-14T14:06:47Z"
+    },
+    {
+      "name": "quote",
+      "url": "https://github.com/gugakatsi/quote",
+      "description": "Quote Tool for Editor.js 2.0",
+      "language": null,
+      "stars": 0,
+      "fork": true,
+      "archived": false,
+      "updated": "2023-05-19T22:28:21Z",
+      "pushed": "2023-04-11T05:21:59Z"
+    },
+    {
+      "name": "react-native-cameraroll",
+      "url": "https://github.com/gugakatsi/react-native-cameraroll",
+      "description": "CameraRoll is a react-native native module that provides access to the local camera roll or photo library.",
+      "language": null,
+      "stars": 1,
+      "fork": true,
+      "archived": false,
+      "updated": "2023-03-04T05:41:02Z",
+      "pushed": "2021-08-28T11:23:58Z"
+    },
+    {
+      "name": "react-native-permissions",
+      "url": "https://github.com/gugakatsi/react-native-permissions",
+      "description": "An unified permissions API for React Native on iOS and Android",
+      "language": null,
+      "stars": 1,
+      "fork": true,
+      "archived": false,
+      "updated": "2023-03-04T05:41:02Z",
+      "pushed": "2022-08-12T12:40:05Z"
+    },
+    {
+      "name": "eslint",
+      "url": "https://github.com/gugakatsi/eslint",
+      "description": "Find and fix problems in your JavaScript code.",
+      "language": null,
+      "stars": 1,
+      "fork": true,
+      "archived": false,
+      "updated": "2023-03-04T05:41:02Z",
+      "pushed": "2023-01-31T01:40:56Z"
+    },
+    {
+      "name": "react-native-dialog",
+      "url": "https://github.com/gugakatsi/react-native-dialog",
+      "description": "Pure JavaScript React-Native dialog",
+      "language": "JavaScript",
+      "stars": 1,
+      "fork": true,
+      "archived": false,
+      "updated": "2023-03-04T05:41:02Z",
+      "pushed": "2019-10-22T21:26:44Z"
+    },
+    {
+      "name": "react-native-collapsible-tab-view",
+      "url": "https://github.com/gugakatsi/react-native-collapsible-tab-view",
+      "description": "A cross-platform Collapsible Tab View component for React Native",
+      "language": "TypeScript",
+      "stars": 1,
+      "fork": true,
+      "archived": false,
+      "updated": "2023-03-04T05:41:02Z",
+      "pushed": "2022-06-22T23:00:00Z"
+    },
+    {
+      "name": "react-native-date-range-picker",
+      "url": "https://github.com/gugakatsi/react-native-date-range-picker",
+      "description": "Simple date range picker extended from react-native-calendars",
+      "language": "JavaScript",
+      "stars": 1,
+      "fork": true,
+      "archived": false,
+      "updated": "2023-03-04T05:41:02Z",
+      "pushed": "2018-05-07T07:15:15Z"
+    }
+  ]
+};

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Guga Katsiashvili — software engineer, open-source libraries, systems programming, and experiments.">
+  <meta name="theme-color" content="#f6f5ef">
+  <title>Guga Katsiashvili — Projects</title>
+  <link rel="icon" href="assets/avatar.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    try {
+      const preference = localStorage.getItem("portfolio-theme");
+      document.documentElement.dataset.theme = preference === "dark" || preference === "light" ? preference :
+        (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    } catch {}
+  </script>
+  <script defer src="config.js"></script>
+  <script defer src="repo-data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#repositories">Skip to repositories</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="#top" aria-label="Guga Katsiashvili, home">
+        <span class="monogram" aria-hidden="true">g<span>.</span></span>
+        <span>gugakatsi</span>
+      </a>
+      <nav aria-label="Main navigation" class="header-nav">
+        <a class="nav-projects" href="#repositories">Repositories</a>
+        <a href="https://github.com/gugakatsi" class="github-link">GitHub <span class="external-arrow" aria-hidden="true"></span></a>
+        <button id="theme-toggle" type="button" class="theme-button" title="Switch color theme" aria-label="Switch to dark theme">☾</button>
+      </nav>
+    </div>
+  </header>
+  <main id="top" class="container">
+    <section class="hero" aria-label="About Guga Katsiashvili">
+      <div class="hero-info">
+        <div class="eyebrow"><span class="status-dot"></span> Software engineer</div>
+        <h1>Guga Katsiashvili<span>.</span></h1>
+        <p id="bio">Product-oriented software engineer interested in software internals, computer science, and building things from first principles.</p>
+        <div class="hero-links">
+          <a href="https://github.com/gugakatsi" class="primary-link">View GitHub profile <span class="external-arrow" aria-hidden="true"></span></a>
+          <a href="#repositories" class="secondary-link">Explore repositories <span class="down-arrow" aria-hidden="true"></span></a>
+        </div>
+      </div>
+      <div class="hero-aside">
+        <img class="avatar" src="assets/avatar.png" alt="Guga Katsiashvili's GitHub avatar" width="132" height="132">
+        <div class="hero-stats">
+          <div><span id="project-total" class="stat-value">20</span><span class="stat-label">original repositories</span></div>
+          <div><span id="language-total" class="stat-value">—</span><span class="stat-label">languages</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured" class="featured-section" aria-labelledby="featured-heading">
+      <div class="section-heading">
+        <h2 id="featured-heading">Selected work</h2>
+        <span>Libraries &amp; systems</span>
+      </div>
+      <div id="featured-grid" class="featured-grid"></div>
+    </section>
+
+    <section id="repositories" class="repositories-section" aria-labelledby="repositories-heading">
+      <div class="section-heading repo-heading">
+        <h2 id="repositories-heading">Repositories</h2>
+        <span id="repo-count" aria-live="polite"></span>
+      </div>
+      <div class="toolbar">
+        <div class="search-wrap">
+          <span class="search-icon" aria-hidden="true"></span>
+          <label for="search" class="sr-only">Search repositories</label>
+          <input id="search" type="search" placeholder="Search repositories…" autocomplete="off">
+        </div>
+        <div class="select-wrap">
+          <label for="language" class="sr-only">Filter by language</label>
+          <select id="language"><option value="all">All languages</option></select>
+        </div>
+        <div class="select-wrap sort-wrap">
+          <label for="sort" class="sr-only">Sort repositories</label>
+          <select id="sort">
+            <option value="featured">Selected first</option>
+            <option value="recent">Recently updated</option>
+            <option value="name">Name A–Z</option>
+            <option value="stars">Most stars</option>
+          </select>
+        </div>
+      </div>
+      <div class="filter-row">
+        <div id="categories" class="categories" role="group" aria-label="Project category"></div>
+        <label class="fork-toggle"><input id="forks" type="checkbox"><span>Show forks</span></label>
+      </div>
+      <div id="repo-grid" class="repo-grid"></div>
+      <div id="empty-state" class="empty-state" hidden>
+        <h3>No repositories found</h3>
+        <p>Try a different search or reset your filters.</p>
+        <button id="reset-filters" type="button">Reset filters</button>
+      </div>
+      <noscript><p>Enable JavaScript to filter the local repository list, or <a href="https://github.com/gugakatsi?tab=repositories">browse all projects on GitHub</a>.</p></noscript>
+    </section>
+  </main>
+  <footer class="container site-footer">
+    <div>Guga Katsiashvili <span class="footer-separator">/</span> <a href="https://github.com/gugakatsi">GitHub <span class="external-arrow" aria-hidden="true"></span></a></div>
+    <div class="footer-right"><span id="updated"></span><span id="privacy" hidden>Traffic analytics via <a href="https://www.cloudflare.com/web-analytics/">Cloudflare</a>.</span></div>
+  </footer>
+</body>
+</html>
